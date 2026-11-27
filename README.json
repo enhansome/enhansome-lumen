@@ -79,7 +79,7 @@
             "language": "PHP",
             "license": "BSD-3-Clause",
             "last_commit": "2022-05-19T22:59:52Z",
-            "open_issues": 192,
+            "open_issues": 194,
             "owner": "dingo",
             "repo": "api",
             "stars": 9392,
@@ -150,7 +150,7 @@
             "open_issues": 17,
             "owner": "hasib32",
             "repo": "rest-api-with-lumen",
-            "stars": 483,
+            "stars": 484,
             "topics": [
               "boilerplate",
               "fractal",
@@ -643,7 +643,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T23:43:27.606Z",
+    "last_updated": "2026-11-27T23:21:58.881Z",
     "original_repository_info": {
       "archived": false,
       "description": ":eyeglasses: :books: Curated list of awesome resources: books, videos, articles about using Lumen (PHP Microframework by Laravel)",
