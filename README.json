@@ -79,10 +79,10 @@
             "language": "PHP",
             "license": "BSD-3-Clause",
             "last_commit": "2022-05-19T22:59:52Z",
-            "open_issues": 194,
+            "open_issues": 196,
             "owner": "dingo",
             "repo": "api",
-            "stars": 9392,
+            "stars": 9393,
             "topics": []
           },
           "first_seen": "2026-08-28T23:59:37.606Z"
@@ -643,7 +643,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:21:58.881Z",
+    "last_updated": "2026-11-28T22:05:51.517Z",
     "original_repository_info": {
       "archived": false,
       "description": ":eyeglasses: :books: Curated list of awesome resources: books, videos, articles about using Lumen (PHP Microframework by Laravel)",
